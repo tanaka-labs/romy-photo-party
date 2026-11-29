@@ -1,0 +1,127 @@
+{
+  "id": "pirates",
+  "name": "Pirates",
+  "inspiredBy": "Pirates",
+  "preview": "themes/pirates/preview.svg",
+  "palette": {
+    "bg1": "#fff3d0",
+    "bg2": "#7fd3ff",
+    "bg3": "#2a7fd6",
+    "primary": "#e8343a",
+    "secondary": "#2a7fd6",
+    "accent": "#ffd23f",
+    "light": "#ffffff",
+    "title": "#ffffff",
+    "titleStroke": "#5b3a29"
+  },
+  "frames": [
+    {
+      "id": "classic",
+      "name": "Classique",
+      "layouts": {
+        "grid": "themes/pirates/frames/classic-grid.svg",
+        "strip": "themes/pirates/frames/classic-strip.svg",
+        "polaroid": "themes/pirates/frames/classic-polaroid.svg",
+        "overlap": "themes/pirates/frames/classic-overlap.svg"
+      }
+    },
+    {
+      "id": "rainbow",
+      "name": "Arc-en-ciel",
+      "layouts": {
+        "grid": "themes/pirates/frames/rainbow-grid.svg",
+        "strip": "themes/pirates/frames/rainbow-strip.svg",
+        "polaroid": "themes/pirates/frames/rainbow-polaroid.svg",
+        "overlap": "themes/pirates/frames/rainbow-overlap.svg"
+      }
+    },
+    {
+      "id": "confetti",
+      "name": "Confettis",
+      "layouts": {
+        "grid": "themes/pirates/frames/confetti-grid.svg",
+        "strip": "themes/pirates/frames/confetti-strip.svg",
+        "polaroid": "themes/pirates/frames/confetti-polaroid.svg",
+        "overlap": "themes/pirates/frames/confetti-overlap.svg"
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "motifs",
+      "name": "Motifs",
+      "src": "themes/pirates/backgrounds/motifs.svg"
+    },
+    {
+      "id": "rayons",
+      "name": "Rayons",
+      "src": "themes/pirates/backgrounds/rayons.svg"
+    },
+    {
+      "id": "pois",
+      "name": "Pois",
+      "src": "themes/pirates/backgrounds/pois.svg"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "pirates/pirateHat",
+      "src": "themes/pirates/stickers/pirateHat.svg"
+    },
+    {
+      "id": "pirates/eyePatch",
+      "src": "themes/pirates/stickers/eyePatch.svg"
+    },
+    {
+      "id": "pirates/treasure",
+      "src": "themes/pirates/stickers/treasure.svg"
+    },
+    {
+      "id": "pirates/treasureMap",
+      "src": "themes/pirates/stickers/treasureMap.svg"
+    },
+    {
+      "id": "pirates/anchor",
+      "src": "themes/pirates/stickers/anchor.svg"
+    },
+    {
+      "id": "pirates/wave",
+      "src": "themes/pirates/stickers/wave.svg"
+    },
+    {
+      "id": "pirates/palm",
+      "src": "themes/pirates/stickers/palm.svg"
+    },
+    {
+      "id": "pirates/moustache",
+      "src": "themes/pirates/stickers/moustache.svg"
+    },
+    {
+      "id": "pirates/star",
+      "src": "themes/pirates/stickers/star.svg"
+    },
+    {
+      "id": "pirates/bubbleWow",
+      "src": "themes/pirates/stickers/bubbleWow.svg"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "pirates/acc-pirateHat",
+      "src": "themes/pirates/accessories/pirateHat.svg"
+    },
+    {
+      "id": "pirates/acc-eyePatch",
+      "src": "themes/pirates/accessories/eyePatch.svg"
+    },
+    {
+      "id": "pirates/acc-moustache",
+      "src": "themes/pirates/accessories/moustache.svg"
+    }
+  ],
+  "prompts": [
+    "Crie « À l’abordage ! »",
+    "Cherche le trésor !",
+    "Fais une tête de pirate !"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "ninja",
+  "name": "Ninjas",
+  "inspiredBy": "Ninja",
+  "preview": "themes/ninja/preview.svg",
+  "palette": {
+    "bg1": "#e6f7e1",
+    "bg2": "#5cc97b",
+    "bg3": "#2b2b3a",
+    "primary": "#e8343a",
+    "secondary": "#2b2b3a",
+    "accent": "#ffd23f",
+    "light": "#ffffff",
+    "title": "#ffffff",
+    "titleStroke": "#1f3b2a"
+  },
+  "frames": [
+    {
+      "id": "classic",
+      "name": "Classique",
+      "layouts": {
+        "grid": "themes/ninja/frames/classic-grid.svg",
+        "strip": "themes/ninja/frames/classic-strip.svg",
+        "polaroid": "themes/ninja/frames/classic-polaroid.svg",
+        "overlap": "themes/ninja/frames/classic-overlap.svg"
+      }
+    },
+    {
+      "id": "rainbow",
+      "name": "Arc-en-ciel",
+      "layouts": {
+        "grid": "themes/ninja/frames/rainbow-grid.svg",
+        "strip": "themes/ninja/frames/rainbow-strip.svg",
+        "polaroid": "themes/ninja/frames/rainbow-polaroid.svg",
+        "overlap": "themes/ninja/frames/rainbow-overlap.svg"
+      }
+    },
+    {
+      "id": "confetti",
+      "name": "Confettis",
+      "layouts": {
+        "grid": "themes/ninja/frames/confetti-grid.svg",
+        "strip": "themes/ninja/frames/confetti-strip.svg",
+        "polaroid": "themes/ninja/frames/confetti-polaroid.svg",
+        "overlap": "themes/ninja/frames/confetti-overlap.svg"
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "motifs",
+      "name": "Motifs",
+      "src": "themes/ninja/backgrounds/motifs.svg"
+    },
+    {
+      "id": "rayons",
+      "name": "Rayons",
+      "src": "themes/ninja/backgrounds/rayons.svg"
+    },
+    {
+      "id": "pois",
+      "name": "Pois",
+      "src": "themes/ninja/backgrounds/pois.svg"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "ninja/ninja",
+      "src": "themes/ninja/stickers/ninja.svg"
+    },
+    {
+      "id": "ninja/shuriken",
+      "src": "themes/ninja/stickers/shuriken.svg"
+    },
+    {
+      "id": "ninja/bamboo",
+      "src": "themes/ninja/stickers/bamboo.svg"
+    },
+    {
+      "id": "ninja/moon",
+      "src": "themes/ninja/stickers/moon.svg"
+    },
+    {
+      "id": "ninja/lightning",
+      "src": "themes/ninja/stickers/lightning.svg"
+    },
+    {
+      "id": "ninja/pow",
+      "src": "themes/ninja/stickers/pow.svg"
+    },
+    {
+      "id": "ninja/star",
+      "src": "themes/ninja/stickers/star.svg"
+    },
+    {
+      "id": "ninja/sakura",
+      "src": "themes/ninja/stickers/sakura.svg"
+    },
+    {
+      "id": "ninja/sparkle",
+      "src": "themes/ninja/stickers/sparkle.svg"
+    },
+    {
+      "id": "ninja/muscle",
+      "src": "themes/ninja/stickers/muscle.svg"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "ninja/acc-mask",
+      "src": "themes/ninja/accessories/mask.svg"
+    },
+    {
+      "id": "ninja/acc-sunglasses",
+      "src": "themes/ninja/accessories/sunglasses.svg"
+    }
+  ],
+  "prompts": [
+    "Fais une pose de ninja !",
+    "Chut… sois un ninja silencieux !",
+    "Fais un coup de karaté !"
+  ]
+}

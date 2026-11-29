@@ -134,3 +134,22 @@ export function transparentShare(src: HTMLCanvasElement): number {
   for (let i = 3; i < d.length; i += 4) if (d[i] < 128) t++;
   return t / (d.length / 4);
 }
+
+export function canShareFiles(files: File[]): boolean {
+  try {
+    return files.length > 0 && typeof navigator.share === 'function' && typeof navigator.canShare === 'function' && navigator.canShare({ files });
+  } catch {
+    return false;
+  }
+}
+
+/** Shares several images at once (iOS: « Enregistrer N images » → Photos). Call from a click handler. */
+export async function shareFiles(files: File[]): Promise<ShareResult> {
+  if (!canShareFiles(files)) return 'unsupported';
+  try {
+    await navigator.share({ files });
+    return 'shared';
+  } catch (e) {
+    return (e as DOMException)?.name === 'AbortError' ? 'cancelled' : 'error';
+  }
+}

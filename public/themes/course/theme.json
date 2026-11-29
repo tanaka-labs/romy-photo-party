@@ -1,0 +1,127 @@
+{
+  "id": "course",
+  "name": "Course de voitures",
+  "inspiredBy": "Course auto",
+  "preview": "themes/course/preview.svg",
+  "palette": {
+    "bg1": "#f2f2f2",
+    "bg2": "#ffd23f",
+    "bg3": "#ff5a5a",
+    "primary": "#e8343a",
+    "secondary": "#2f62e8",
+    "accent": "#ffd23f",
+    "light": "#ffffff",
+    "title": "#ffffff",
+    "titleStroke": "#2b2b3a"
+  },
+  "frames": [
+    {
+      "id": "classic",
+      "name": "Classique",
+      "layouts": {
+        "grid": "themes/course/frames/classic-grid.svg",
+        "strip": "themes/course/frames/classic-strip.svg",
+        "polaroid": "themes/course/frames/classic-polaroid.svg",
+        "overlap": "themes/course/frames/classic-overlap.svg"
+      }
+    },
+    {
+      "id": "rainbow",
+      "name": "Arc-en-ciel",
+      "layouts": {
+        "grid": "themes/course/frames/rainbow-grid.svg",
+        "strip": "themes/course/frames/rainbow-strip.svg",
+        "polaroid": "themes/course/frames/rainbow-polaroid.svg",
+        "overlap": "themes/course/frames/rainbow-overlap.svg"
+      }
+    },
+    {
+      "id": "confetti",
+      "name": "Confettis",
+      "layouts": {
+        "grid": "themes/course/frames/confetti-grid.svg",
+        "strip": "themes/course/frames/confetti-strip.svg",
+        "polaroid": "themes/course/frames/confetti-polaroid.svg",
+        "overlap": "themes/course/frames/confetti-overlap.svg"
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "motifs",
+      "name": "Motifs",
+      "src": "themes/course/backgrounds/motifs.svg"
+    },
+    {
+      "id": "rayons",
+      "name": "Rayons",
+      "src": "themes/course/backgrounds/rayons.svg"
+    },
+    {
+      "id": "pois",
+      "name": "Pois",
+      "src": "themes/course/backgrounds/pois.svg"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "course/raceCar",
+      "src": "themes/course/stickers/raceCar.svg"
+    },
+    {
+      "id": "course/checkeredFlag",
+      "src": "themes/course/stickers/checkeredFlag.svg"
+    },
+    {
+      "id": "course/trophy",
+      "src": "themes/course/stickers/trophy.svg"
+    },
+    {
+      "id": "course/medal",
+      "src": "themes/course/stickers/medal.svg"
+    },
+    {
+      "id": "course/lightning",
+      "src": "themes/course/stickers/lightning.svg"
+    },
+    {
+      "id": "course/zap",
+      "src": "themes/course/stickers/zap.svg"
+    },
+    {
+      "id": "course/star",
+      "src": "themes/course/stickers/star.svg"
+    },
+    {
+      "id": "course/rocket",
+      "src": "themes/course/stickers/rocket.svg"
+    },
+    {
+      "id": "course/sunglasses",
+      "src": "themes/course/stickers/sunglasses.svg"
+    },
+    {
+      "id": "course/confetti",
+      "src": "themes/course/stickers/confetti.svg"
+    },
+    {
+      "id": "course/bubbleWow",
+      "src": "themes/course/stickers/bubbleWow.svg"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "course/acc-sunglasses",
+      "src": "themes/course/accessories/sunglasses.svg"
+    },
+    {
+      "id": "course/acc-starGlasses",
+      "src": "themes/course/accessories/starGlasses.svg"
+    }
+  ],
+  "prompts": [
+    "Fais vroum vroum !",
+    "Tiens ton volant !",
+    "Lève ta coupe de champion !"
+  ]
+}

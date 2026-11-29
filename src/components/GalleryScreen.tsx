@@ -1,13 +1,14 @@
 import { useEffect, useState } from 'react';
 import type { ThemeManifest } from '../lib/themes';
 import { deleteSession, getFinal, listSessions, storageEstimate, type SessionMeta } from '../lib/storage';
-import { buildZip, canShareFile, downloadBlob, fileName, shareFile, toFile } from '../lib/export';
+import { buildZip, canShareFile, canShareFiles, downloadBlob, fileName, shareFile, shareFiles, toFile } from '../lib/export';
 import { Confirm } from './common';
 import { Icon } from './Icons';
 
 interface Props { themes: ThemeManifest[]; onBack: () => void }
 
 const fmtDate = (t: number) => new Date(t).toLocaleString('fr-FR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+const BATCH = 20; // photos per share sheet (keeps memory low on iPad)
 const mb = (n: number) => `${(n / 1024 / 1024).toFixed(n > 1e9 ? 0 : 1)} Mo`;
 
 export function GalleryScreen({ themes, onBack }: Props) {
@@ -17,6 +18,7 @@ export function GalleryScreen({ themes, onBack }: Props) {
   const [toDelete, setToDelete] = useState<SessionMeta | null>(null);
   const [zipState, setZipState] = useState<null | { done: number; total: number } | { blob: Blob }>(null);
   const [usage, setUsage] = useState<string>('');
+  const [batch, setBatch] = useState<null | { start: number; files: File[] } | { loading: true } | { done: number }>(null);
 
   const load = async () => {
     try {
@@ -69,6 +71,38 @@ export function GalleryScreen({ themes, onBack }: Props) {
     else downloadBlob(f, f.name);
   };
 
+  /** Loads the next group of decorated photos; the share itself needs a fresh tap. */
+  const prepareBatch = async (start: number) => {
+    if (!items) return;
+    setError(null);
+    setBatch({ loading: true });
+    try {
+      const slice = items.slice(start, start + BATCH);
+      const files: File[] = [];
+      for (const m of slice) {
+        const b = await getFinal(m.id);
+        if (b) files.push(toFile(b, `${fileName(m.createdAt)}.jpg`));
+      }
+      if (!canShareFiles(files)) {
+        setBatch(null);
+        setError("Ce navigateur ne peut pas enregistrer plusieurs photos d’un coup. Utilise « Tout exporter (ZIP) ».");
+        return;
+      }
+      setBatch({ start, files });
+    } catch {
+      setBatch(null);
+      setError('Impossible de préparer les photos.');
+    }
+  };
+  const saveBatch = async (start: number, files: File[]) => {
+    const r = await shareFiles(files);
+    if (r === 'shared') {
+      const next = start + files.length;
+      if (items && next < items.length) void prepareBatch(next);
+      else setBatch({ done: items?.length ?? next });
+    } else if (r !== 'cancelled') setError("L’enregistrement n’a pas fonctionné. Réessaie, ou utilise « Tout exporter (ZIP) ».");
+  };
+
   const themeName = (id: string) => themes.find((t) => t.id === id)?.name ?? id;
 
   return (
@@ -81,6 +115,31 @@ export function GalleryScreen({ themes, onBack }: Props) {
           <Icon name="zip" /> Tout exporter (ZIP)
         </button>
       </header>
+      {items && items.length > 0 && (
+        <div className="note center photos-batch">
+          {!batch && (
+            <button className="btn big primary" onClick={() => void prepareBatch(0)}>
+              <Icon name="share" /> Enregistrer toutes les photos dans Photos ({items.length})
+            </button>
+          )}
+          {batch && 'loading' in batch && <span>Préparation des photos…</span>}
+          {batch && 'files' in batch && (
+            <>
+              <span>Photos {batch.start + 1} à {batch.start + batch.files.length} sur {items.length} prêtes. Touche le bouton puis choisis « Enregistrer {batch.files.length > 1 ? `${batch.files.length} images` : 'l’image'} ».</span>
+              <button className="btn big primary" onClick={() => void saveBatch(batch.start, batch.files)}>
+                <Icon name="share" /> Enregistrer {batch.files.length} photo{batch.files.length > 1 ? 's' : ''}
+              </button>
+              <button className="btn" onClick={() => setBatch(null)}>Annuler</button>
+            </>
+          )}
+          {batch && 'done' in batch && (
+            <>
+              <span>C’est fait : {batch.done} photo{batch.done > 1 ? 's' : ''} envoyée{batch.done > 1 ? 's' : ''} vers Photos.</span>
+              <button className="btn" onClick={() => setBatch(null)}>OK</button>
+            </>
+          )}
+        </div>
+      )}
       {usage && <p className="hint small center">Stockage local : {usage}. Exporte tout avant d’effacer les données de Safari.</p>}
       {error && <p className="error-box" role="alert">{error}</p>}
       {zipState && 'done' in zipState && <p className="note center">Création du ZIP… {zipState.done} / {zipState.total}</p>}
@@ -120,6 +179,7 @@ export function GalleryScreen({ themes, onBack }: Props) {
           onYes={async () => {
             await deleteSession(toDelete.id);
             setZipState(null); // a ZIP built before the deletion is stale
+            setBatch(null);
             setToDelete(null);
             setOpen(null);
             void load();

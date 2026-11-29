@@ -29,8 +29,8 @@ describe('prompts', () => {
 describe('theme manifests', () => {
   const dir = path.resolve(__dirname, '../../public/themes');
   const index = JSON.parse(fs.readFileSync(path.join(dir, 'index.json'), 'utf8'));
-  it('has ten themes, each valid with frames for every layout and enough stickers', () => {
-    expect(index.themes).toHaveLength(10);
+  it('has sixteen themes, each valid with frames for every layout and enough stickers', () => {
+    expect(index.themes).toHaveLength(16);
     for (const id of index.themes) {
       const m = normalizeManifest(JSON.parse(fs.readFileSync(path.join(dir, id, 'theme.json'), 'utf8')))!;
       expect(m).not.toBeNull();

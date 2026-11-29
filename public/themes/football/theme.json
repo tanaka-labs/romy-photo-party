@@ -1,0 +1,127 @@
+{
+  "id": "football",
+  "name": "Football",
+  "inspiredBy": "Football",
+  "preview": "themes/football/preview.svg",
+  "palette": {
+    "bg1": "#e4ffd6",
+    "bg2": "#46b85a",
+    "bg3": "#2f62e8",
+    "primary": "#2f62e8",
+    "secondary": "#ffffff",
+    "accent": "#ffd23f",
+    "light": "#ffffff",
+    "title": "#ffffff",
+    "titleStroke": "#1f5a2a"
+  },
+  "frames": [
+    {
+      "id": "classic",
+      "name": "Classique",
+      "layouts": {
+        "grid": "themes/football/frames/classic-grid.svg",
+        "strip": "themes/football/frames/classic-strip.svg",
+        "polaroid": "themes/football/frames/classic-polaroid.svg",
+        "overlap": "themes/football/frames/classic-overlap.svg"
+      }
+    },
+    {
+      "id": "rainbow",
+      "name": "Arc-en-ciel",
+      "layouts": {
+        "grid": "themes/football/frames/rainbow-grid.svg",
+        "strip": "themes/football/frames/rainbow-strip.svg",
+        "polaroid": "themes/football/frames/rainbow-polaroid.svg",
+        "overlap": "themes/football/frames/rainbow-overlap.svg"
+      }
+    },
+    {
+      "id": "confetti",
+      "name": "Confettis",
+      "layouts": {
+        "grid": "themes/football/frames/confetti-grid.svg",
+        "strip": "themes/football/frames/confetti-strip.svg",
+        "polaroid": "themes/football/frames/confetti-polaroid.svg",
+        "overlap": "themes/football/frames/confetti-overlap.svg"
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "motifs",
+      "name": "Motifs",
+      "src": "themes/football/backgrounds/motifs.svg"
+    },
+    {
+      "id": "rayons",
+      "name": "Rayons",
+      "src": "themes/football/backgrounds/rayons.svg"
+    },
+    {
+      "id": "pois",
+      "name": "Pois",
+      "src": "themes/football/backgrounds/pois.svg"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "football/soccerBall",
+      "src": "themes/football/stickers/soccerBall.svg"
+    },
+    {
+      "id": "football/goal",
+      "src": "themes/football/stickers/goal.svg"
+    },
+    {
+      "id": "football/jersey",
+      "src": "themes/football/stickers/jersey.svg"
+    },
+    {
+      "id": "football/trophy",
+      "src": "themes/football/stickers/trophy.svg"
+    },
+    {
+      "id": "football/medal",
+      "src": "themes/football/stickers/medal.svg"
+    },
+    {
+      "id": "football/star",
+      "src": "themes/football/stickers/star.svg"
+    },
+    {
+      "id": "football/muscle",
+      "src": "themes/football/stickers/muscle.svg"
+    },
+    {
+      "id": "football/sparkle",
+      "src": "themes/football/stickers/sparkle.svg"
+    },
+    {
+      "id": "football/confetti",
+      "src": "themes/football/stickers/confetti.svg"
+    },
+    {
+      "id": "football/bubbleWow",
+      "src": "themes/football/stickers/bubbleWow.svg"
+    },
+    {
+      "id": "football/lightning",
+      "src": "themes/football/stickers/lightning.svg"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "football/acc-sunglasses",
+      "src": "themes/football/accessories/sunglasses.svg"
+    },
+    {
+      "id": "football/acc-partyHat",
+      "src": "themes/football/accessories/partyHat.svg"
+    }
+  ],
+  "prompts": [
+    "Fais ta célébration de but !",
+    "Crie « But ! »",
+    "Montre tes muscles de champion !"
+  ]
+}

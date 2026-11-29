@@ -1,0 +1,136 @@
+{
+  "id": "heros-toile",
+  "name": "Héros de la toile",
+  "inspiredBy": "Héros araignée (style original)",
+  "preview": "themes/heros-toile/preview.svg",
+  "palette": {
+    "bg1": "#dff1ff",
+    "bg2": "#4d8cff",
+    "bg3": "#ff5a5a",
+    "primary": "#e8343a",
+    "secondary": "#2f62e8",
+    "accent": "#ffd400",
+    "light": "#ffffff",
+    "title": "#ffffff",
+    "titleStroke": "#1d2a6b"
+  },
+  "frames": [
+    {
+      "id": "classic",
+      "name": "Classique",
+      "layouts": {
+        "grid": "themes/heros-toile/frames/classic-grid.svg",
+        "strip": "themes/heros-toile/frames/classic-strip.svg",
+        "polaroid": "themes/heros-toile/frames/classic-polaroid.svg",
+        "overlap": "themes/heros-toile/frames/classic-overlap.svg"
+      }
+    },
+    {
+      "id": "rainbow",
+      "name": "Arc-en-ciel",
+      "layouts": {
+        "grid": "themes/heros-toile/frames/rainbow-grid.svg",
+        "strip": "themes/heros-toile/frames/rainbow-strip.svg",
+        "polaroid": "themes/heros-toile/frames/rainbow-polaroid.svg",
+        "overlap": "themes/heros-toile/frames/rainbow-overlap.svg"
+      }
+    },
+    {
+      "id": "confetti",
+      "name": "Confettis",
+      "layouts": {
+        "grid": "themes/heros-toile/frames/confetti-grid.svg",
+        "strip": "themes/heros-toile/frames/confetti-strip.svg",
+        "polaroid": "themes/heros-toile/frames/confetti-polaroid.svg",
+        "overlap": "themes/heros-toile/frames/confetti-overlap.svg"
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "motifs",
+      "name": "Motifs",
+      "src": "themes/heros-toile/backgrounds/motifs.svg"
+    },
+    {
+      "id": "rayons",
+      "name": "Rayons",
+      "src": "themes/heros-toile/backgrounds/rayons.svg"
+    },
+    {
+      "id": "pois",
+      "name": "Pois",
+      "src": "themes/heros-toile/backgrounds/pois.svg"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "heros-toile/spider",
+      "src": "themes/heros-toile/stickers/spider.svg"
+    },
+    {
+      "id": "heros-toile/web",
+      "src": "themes/heros-toile/stickers/web.svg"
+    },
+    {
+      "id": "heros-toile/city",
+      "src": "themes/heros-toile/stickers/city.svg"
+    },
+    {
+      "id": "heros-toile/mask",
+      "src": "themes/heros-toile/stickers/mask.svg"
+    },
+    {
+      "id": "heros-toile/pow",
+      "src": "themes/heros-toile/stickers/pow.svg"
+    },
+    {
+      "id": "heros-toile/zap",
+      "src": "themes/heros-toile/stickers/zap.svg"
+    },
+    {
+      "id": "heros-toile/boum",
+      "src": "themes/heros-toile/stickers/boum.svg"
+    },
+    {
+      "id": "heros-toile/lightning",
+      "src": "themes/heros-toile/stickers/lightning.svg"
+    },
+    {
+      "id": "heros-toile/shield",
+      "src": "themes/heros-toile/stickers/shield.svg"
+    },
+    {
+      "id": "heros-toile/muscle",
+      "src": "themes/heros-toile/stickers/muscle.svg"
+    },
+    {
+      "id": "heros-toile/bubbleWow",
+      "src": "themes/heros-toile/stickers/bubbleWow.svg"
+    },
+    {
+      "id": "heros-toile/star",
+      "src": "themes/heros-toile/stickers/star.svg"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "heros-toile/acc-mask",
+      "src": "themes/heros-toile/accessories/mask.svg"
+    },
+    {
+      "id": "heros-toile/acc-sunglasses",
+      "src": "themes/heros-toile/accessories/sunglasses.svg"
+    },
+    {
+      "id": "heros-toile/acc-starGlasses",
+      "src": "themes/heros-toile/accessories/starGlasses.svg"
+    }
+  ],
+  "prompts": [
+    "Lance ta toile !",
+    "Grimpe comme une araignée !",
+    "Prends une pose de héros !",
+    "Saute au-dessus des immeubles !"
+  ]
+}

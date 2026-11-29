@@ -1,0 +1,127 @@
+{
+  "id": "espace",
+  "name": "Espace et robots",
+  "inspiredBy": "Espace",
+  "preview": "themes/espace/preview.svg",
+  "palette": {
+    "bg1": "#1b1f4b",
+    "bg2": "#3b3f9e",
+    "bg3": "#7b2ff7",
+    "primary": "#ff6b3d",
+    "secondary": "#4fc3f7",
+    "accent": "#ffd23f",
+    "light": "#e9fbff",
+    "title": "#ffffff",
+    "titleStroke": "#1b1f4b"
+  },
+  "frames": [
+    {
+      "id": "classic",
+      "name": "Classique",
+      "layouts": {
+        "grid": "themes/espace/frames/classic-grid.svg",
+        "strip": "themes/espace/frames/classic-strip.svg",
+        "polaroid": "themes/espace/frames/classic-polaroid.svg",
+        "overlap": "themes/espace/frames/classic-overlap.svg"
+      }
+    },
+    {
+      "id": "rainbow",
+      "name": "Arc-en-ciel",
+      "layouts": {
+        "grid": "themes/espace/frames/rainbow-grid.svg",
+        "strip": "themes/espace/frames/rainbow-strip.svg",
+        "polaroid": "themes/espace/frames/rainbow-polaroid.svg",
+        "overlap": "themes/espace/frames/rainbow-overlap.svg"
+      }
+    },
+    {
+      "id": "confetti",
+      "name": "Confettis",
+      "layouts": {
+        "grid": "themes/espace/frames/confetti-grid.svg",
+        "strip": "themes/espace/frames/confetti-strip.svg",
+        "polaroid": "themes/espace/frames/confetti-polaroid.svg",
+        "overlap": "themes/espace/frames/confetti-overlap.svg"
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "motifs",
+      "name": "Motifs",
+      "src": "themes/espace/backgrounds/motifs.svg"
+    },
+    {
+      "id": "rayons",
+      "name": "Rayons",
+      "src": "themes/espace/backgrounds/rayons.svg"
+    },
+    {
+      "id": "pois",
+      "name": "Pois",
+      "src": "themes/espace/backgrounds/pois.svg"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "espace/rocket",
+      "src": "themes/espace/stickers/rocket.svg"
+    },
+    {
+      "id": "espace/robot",
+      "src": "themes/espace/stickers/robot.svg"
+    },
+    {
+      "id": "espace/planet",
+      "src": "themes/espace/stickers/planet.svg"
+    },
+    {
+      "id": "espace/ufo",
+      "src": "themes/espace/stickers/ufo.svg"
+    },
+    {
+      "id": "espace/astronaut",
+      "src": "themes/espace/stickers/astronaut.svg"
+    },
+    {
+      "id": "espace/alien",
+      "src": "themes/espace/stickers/alien.svg"
+    },
+    {
+      "id": "espace/moon",
+      "src": "themes/espace/stickers/moon.svg"
+    },
+    {
+      "id": "espace/star",
+      "src": "themes/espace/stickers/star.svg"
+    },
+    {
+      "id": "espace/neonStar",
+      "src": "themes/espace/stickers/neonStar.svg"
+    },
+    {
+      "id": "espace/sparkle",
+      "src": "themes/espace/stickers/sparkle.svg"
+    },
+    {
+      "id": "espace/lightning",
+      "src": "themes/espace/stickers/lightning.svg"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "espace/acc-starGlasses",
+      "src": "themes/espace/accessories/starGlasses.svg"
+    },
+    {
+      "id": "espace/acc-sunglasses",
+      "src": "themes/espace/accessories/sunglasses.svg"
+    }
+  ],
+  "prompts": [
+    "Fais le robot !",
+    "Trois, deux, un… décollage !",
+    "Flotte comme un astronaute !"
+  ]
+}

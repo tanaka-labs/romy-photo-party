@@ -26,6 +26,8 @@ Avant la fête :
 3. Optionnel : Accès guidé (Réglages › Accessibilité) après avoir vérifié l'export.
 4. iPad branché, fixé à hauteur d'enfant, lumière de face.
 
+Pendant ou après la fête : Galerie › **Enregistrer toutes les photos dans Photos** (feuille de partage, « Enregistrer N images », par lots de 20). Safari ne permet pas d'enregistrer dans Photos sans un geste : un appui par lot.
+
 Après la fête : Réglages parents (appui long ⚙︎ en bas à droite + calcul) › Galerie › **Tout exporter (ZIP)** › AirDrop vers le Mac. Le ZIP contient `decorees/` et `originales/`.
 
 ## Fonctionnement
@@ -47,9 +49,9 @@ Accueil → Thème → Caméra prête → 4 photos automatiques (consigne vocale
 
 ## Thèmes
 
-10 thèmes d'illustrations SVG originales générées par `scripts/gen-themes.mjs` (motifs dans `scripts/motifs.mjs`) vers `public/themes/<id>/` (`theme.json`, `preview.svg`, `frames/`, `backgrounds/`, `stickers/`, `accessories/`) + un pack commun `_general`. Chargement via un manifeste commun avec thème de secours ; aucun code React par thème.
+16 thèmes d'illustrations SVG originales générées par `scripts/gen-themes.mjs` (motifs dans `scripts/motifs.mjs`) vers `public/themes/<id>/` (`theme.json`, `preview.svg`, `frames/`, `backgrounds/`, `stickers/`, `accessories/`) + un pack commun `_general`. Chargement via un manifeste commun avec thème de secours ; aucun code React par thème.
 
-Noms des thèmes (inspirations du cahier des charges) : Stars de la K-pop, Royaume de glace, Princesses, Aloha les vagues, Super-héros, La maison des chats, Licorne, Dinosaures, Kawaii Japon, Anniversaire. Aucune image de personnage protégée n'est incluse ; les parents peuvent importer localement leurs propres images (jamais publiées).
+Noms des thèmes (inspirations du cahier des charges) : Stars de la K-pop, Royaume de glace, Princesses, Aloha les vagues, Super-héros, La maison des chats, Licorne, Dinosaures, Kawaii Japon, Anniversaire, Héros de la toile, Ninjas, Espace et robots, Pirates, Course de voitures, Football. Aucune image de personnage protégée n'est incluse ; les parents peuvent importer localement leurs propres images (jamais publiées).
 
 ## Tests effectués (navigateur Chromium du Mac, caméra simulée)
 
