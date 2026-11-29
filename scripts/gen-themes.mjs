@@ -225,32 +225,32 @@ for (const t of THEMES) {
       const f = frame(t, style, lid);
       nice = f.nice;
       write(`${dir}/frames/${style}-${lid}.svg`, f.svg);
-      layouts[lid] = `/themes/${dir}/frames/${style}-${lid}.svg`;
+      layouts[lid] = `themes/${dir}/frames/${style}-${lid}.svg`;
     }
     frames.push({ id: style, name: nice, layouts });
   }
   const backgrounds = [];
   for (const [kind, name] of [['motifs', 'Motifs'], ['rayons', 'Rayons'], ['pois', 'Pois']]) {
     write(`${dir}/backgrounds/${kind}.svg`, background(t, kind));
-    backgrounds.push({ id: kind, name, src: `/themes/${dir}/backgrounds/${kind}.svg` });
+    backgrounds.push({ id: kind, name, src: `themes/${dir}/backgrounds/${kind}.svg` });
   }
   const stickers = t.stickers.map((m) => {
     write(`${dir}/stickers/${m}.svg`, svgDoc(400, 400, motifs[m](t.palette)).replace('viewBox="0 0 400 400"', 'viewBox="0 0 200 200"'));
-    return { id: `${dir}/${m}`, src: `/themes/${dir}/stickers/${m}.svg` };
+    return { id: `${dir}/${m}`, src: `themes/${dir}/stickers/${m}.svg` };
   });
   const accessories = t.accessories.map((m) => {
     write(`${dir}/accessories/${m}.svg`, svgDoc(400, 400, motifs[m](t.palette)).replace('viewBox="0 0 400 400"', 'viewBox="0 0 200 200"'));
-    return { id: `${dir}/acc-${m}`, src: `/themes/${dir}/accessories/${m}.svg` };
+    return { id: `${dir}/acc-${m}`, src: `themes/${dir}/accessories/${m}.svg` };
   });
   write(`${dir}/preview.svg`, preview(t));
-  const manifest = { id: t.id, name: t.name, inspiredBy: t.inspired, preview: `/themes/${dir}/preview.svg`, palette: t.palette, frames, backgrounds, stickers, accessories, prompts: t.prompts };
+  const manifest = { id: t.id, name: t.name, inspiredBy: t.inspired, preview: `themes/${dir}/preview.svg`, palette: t.palette, frames, backgrounds, stickers, accessories, prompts: t.prompts };
   write(`${dir}/theme.json`, JSON.stringify(manifest, null, 2));
   index.push(t.id);
 }
 const g = GENERAL;
 const gStickers = g.stickers.map((m) => {
   write(`${g.id}/stickers/${m}.svg`, svgDoc(400, 400, motifs[m](g.palette)).replace('viewBox="0 0 400 400"', 'viewBox="0 0 200 200"'));
-  return { id: `${g.id}/${m}`, src: `/themes/${g.id}/stickers/${m}.svg` };
+  return { id: `${g.id}/${m}`, src: `themes/${g.id}/stickers/${m}.svg` };
 });
 write(`${g.id}/theme.json`, JSON.stringify({ id: g.id, name: g.name, stickers: gStickers }, null, 2));
 write('index.json', JSON.stringify({ themes: index, general: g.id }, null, 2));

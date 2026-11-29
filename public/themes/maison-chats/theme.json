@@ -2,7 +2,7 @@
   "id": "maison-chats",
   "name": "La maison des chats",
   "inspiredBy": "Gabby et la maison magique",
-  "preview": "/themes/maison-chats/preview.svg",
+  "preview": "themes/maison-chats/preview.svg",
   "palette": {
     "bg1": "#ffe0f0",
     "bg2": "#e2c7ff",
@@ -19,30 +19,30 @@
       "id": "classic",
       "name": "Classique",
       "layouts": {
-        "grid": "/themes/maison-chats/frames/classic-grid.svg",
-        "strip": "/themes/maison-chats/frames/classic-strip.svg",
-        "polaroid": "/themes/maison-chats/frames/classic-polaroid.svg",
-        "overlap": "/themes/maison-chats/frames/classic-overlap.svg"
+        "grid": "themes/maison-chats/frames/classic-grid.svg",
+        "strip": "themes/maison-chats/frames/classic-strip.svg",
+        "polaroid": "themes/maison-chats/frames/classic-polaroid.svg",
+        "overlap": "themes/maison-chats/frames/classic-overlap.svg"
       }
     },
     {
       "id": "rainbow",
       "name": "Arc-en-ciel",
       "layouts": {
-        "grid": "/themes/maison-chats/frames/rainbow-grid.svg",
-        "strip": "/themes/maison-chats/frames/rainbow-strip.svg",
-        "polaroid": "/themes/maison-chats/frames/rainbow-polaroid.svg",
-        "overlap": "/themes/maison-chats/frames/rainbow-overlap.svg"
+        "grid": "themes/maison-chats/frames/rainbow-grid.svg",
+        "strip": "themes/maison-chats/frames/rainbow-strip.svg",
+        "polaroid": "themes/maison-chats/frames/rainbow-polaroid.svg",
+        "overlap": "themes/maison-chats/frames/rainbow-overlap.svg"
       }
     },
     {
       "id": "confetti",
       "name": "Confettis",
       "layouts": {
-        "grid": "/themes/maison-chats/frames/confetti-grid.svg",
-        "strip": "/themes/maison-chats/frames/confetti-strip.svg",
-        "polaroid": "/themes/maison-chats/frames/confetti-polaroid.svg",
-        "overlap": "/themes/maison-chats/frames/confetti-overlap.svg"
+        "grid": "themes/maison-chats/frames/confetti-grid.svg",
+        "strip": "themes/maison-chats/frames/confetti-strip.svg",
+        "polaroid": "themes/maison-chats/frames/confetti-polaroid.svg",
+        "overlap": "themes/maison-chats/frames/confetti-overlap.svg"
       }
     }
   ],
@@ -50,81 +50,81 @@
     {
       "id": "motifs",
       "name": "Motifs",
-      "src": "/themes/maison-chats/backgrounds/motifs.svg"
+      "src": "themes/maison-chats/backgrounds/motifs.svg"
     },
     {
       "id": "rayons",
       "name": "Rayons",
-      "src": "/themes/maison-chats/backgrounds/rayons.svg"
+      "src": "themes/maison-chats/backgrounds/rayons.svg"
     },
     {
       "id": "pois",
       "name": "Pois",
-      "src": "/themes/maison-chats/backgrounds/pois.svg"
+      "src": "themes/maison-chats/backgrounds/pois.svg"
     }
   ],
   "stickers": [
     {
       "id": "maison-chats/cat",
-      "src": "/themes/maison-chats/stickers/cat.svg"
+      "src": "themes/maison-chats/stickers/cat.svg"
     },
     {
       "id": "maison-chats/catEars",
-      "src": "/themes/maison-chats/stickers/catEars.svg"
+      "src": "themes/maison-chats/stickers/catEars.svg"
     },
     {
       "id": "maison-chats/paw",
-      "src": "/themes/maison-chats/stickers/paw.svg"
+      "src": "themes/maison-chats/stickers/paw.svg"
     },
     {
       "id": "maison-chats/cupcake",
-      "src": "/themes/maison-chats/stickers/cupcake.svg"
+      "src": "themes/maison-chats/stickers/cupcake.svg"
     },
     {
       "id": "maison-chats/dollhouse",
-      "src": "/themes/maison-chats/stickers/dollhouse.svg"
+      "src": "themes/maison-chats/stickers/dollhouse.svg"
     },
     {
       "id": "maison-chats/rainbow",
-      "src": "/themes/maison-chats/stickers/rainbow.svg"
+      "src": "themes/maison-chats/stickers/rainbow.svg"
     },
     {
       "id": "maison-chats/yarn",
-      "src": "/themes/maison-chats/stickers/yarn.svg"
+      "src": "themes/maison-chats/stickers/yarn.svg"
     },
     {
       "id": "maison-chats/heart",
-      "src": "/themes/maison-chats/stickers/heart.svg"
+      "src": "themes/maison-chats/stickers/heart.svg"
     },
     {
       "id": "maison-chats/star",
-      "src": "/themes/maison-chats/stickers/star.svg"
+      "src": "themes/maison-chats/stickers/star.svg"
     },
     {
       "id": "maison-chats/bow",
-      "src": "/themes/maison-chats/stickers/bow.svg"
+      "src": "themes/maison-chats/stickers/bow.svg"
     },
     {
       "id": "maison-chats/butterfly",
-      "src": "/themes/maison-chats/stickers/butterfly.svg"
+      "src": "themes/maison-chats/stickers/butterfly.svg"
     },
     {
       "id": "maison-chats/lollipop",
-      "src": "/themes/maison-chats/stickers/lollipop.svg"
+      "src": "themes/maison-chats/stickers/lollipop.svg"
     }
   ],
   "accessories": [
     {
       "id": "maison-chats/acc-catEars",
-      "src": "/themes/maison-chats/accessories/catEars.svg"
+      "src": "themes/maison-chats/accessories/catEars.svg"
     },
     {
       "id": "maison-chats/acc-bow",
-      "src": "/themes/maison-chats/accessories/bow.svg"
+      "src": "themes/maison-chats/accessories/bow.svg"
     },
     {
       "id": "maison-chats/acc-heartGlasses",
-      "src": "/themes/maison-chats/accessories/heartGlasses.svg"
+      "src": "themes/maison-chats/accessories/heartGlasses.svg"
     }
   ],
   "prompts": [

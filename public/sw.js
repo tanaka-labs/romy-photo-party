@@ -22,7 +22,7 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return;
   if (req.mode === 'navigate') {
     // network first for the page, cached shell when offline
-    event.respondWith(fetch(req).catch(() => caches.match('/', { ignoreSearch: true, ignoreVary: true }).then((r) => r || caches.match('/index.html'))));
+    event.respondWith(fetch(req).catch(() => caches.match('./', { ignoreSearch: true, ignoreVary: true }).then((r) => r || caches.match('index.html'))));
     return;
   }
   event.respondWith(caches.match(req, { ignoreSearch: true, ignoreVary: true }).then((hit) => hit || fetch(req)));

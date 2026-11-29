@@ -48,12 +48,12 @@ export interface ThemeLibrary { themes: ThemeManifest[]; general: AssetRef[] }
 
 export async function loadThemeLibrary(): Promise<ThemeLibrary> {
   try {
-    const idx = (await (await fetch('/themes/index.json')).json()) as { themes: string[]; general: string };
+    const idx = (await (await fetch('themes/index.json')).json()) as { themes: string[]; general: string };
     const themes = (
       await Promise.all(
         idx.themes.map(async (id) => {
           try {
-            return normalizeManifest(await (await fetch(`/themes/${id}/theme.json`)).json());
+            return normalizeManifest(await (await fetch(`themes/${id}/theme.json`)).json());
           } catch {
             return null;
           }
@@ -62,7 +62,7 @@ export async function loadThemeLibrary(): Promise<ThemeLibrary> {
     ).filter((t): t is ThemeManifest => !!t);
     let general: AssetRef[] = [];
     try {
-      const g = (await (await fetch(`/themes/${idx.general}/theme.json`)).json()) as { stickers: AssetRef[] };
+      const g = (await (await fetch(`themes/${idx.general}/theme.json`)).json()) as { stickers: AssetRef[] };
       general = g.stickers ?? [];
     } catch {
       /* optional */

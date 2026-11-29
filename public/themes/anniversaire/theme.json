@@ -2,7 +2,7 @@
   "id": "anniversaire",
   "name": "Anniversaire",
   "inspiredBy": "Anniversaire",
-  "preview": "/themes/anniversaire/preview.svg",
+  "preview": "themes/anniversaire/preview.svg",
   "palette": {
     "bg1": "#fff5d6",
     "bg2": "#ffd0e6",
@@ -19,30 +19,30 @@
       "id": "classic",
       "name": "Classique",
       "layouts": {
-        "grid": "/themes/anniversaire/frames/classic-grid.svg",
-        "strip": "/themes/anniversaire/frames/classic-strip.svg",
-        "polaroid": "/themes/anniversaire/frames/classic-polaroid.svg",
-        "overlap": "/themes/anniversaire/frames/classic-overlap.svg"
+        "grid": "themes/anniversaire/frames/classic-grid.svg",
+        "strip": "themes/anniversaire/frames/classic-strip.svg",
+        "polaroid": "themes/anniversaire/frames/classic-polaroid.svg",
+        "overlap": "themes/anniversaire/frames/classic-overlap.svg"
       }
     },
     {
       "id": "rainbow",
       "name": "Arc-en-ciel",
       "layouts": {
-        "grid": "/themes/anniversaire/frames/rainbow-grid.svg",
-        "strip": "/themes/anniversaire/frames/rainbow-strip.svg",
-        "polaroid": "/themes/anniversaire/frames/rainbow-polaroid.svg",
-        "overlap": "/themes/anniversaire/frames/rainbow-overlap.svg"
+        "grid": "themes/anniversaire/frames/rainbow-grid.svg",
+        "strip": "themes/anniversaire/frames/rainbow-strip.svg",
+        "polaroid": "themes/anniversaire/frames/rainbow-polaroid.svg",
+        "overlap": "themes/anniversaire/frames/rainbow-overlap.svg"
       }
     },
     {
       "id": "confetti",
       "name": "Confettis",
       "layouts": {
-        "grid": "/themes/anniversaire/frames/confetti-grid.svg",
-        "strip": "/themes/anniversaire/frames/confetti-strip.svg",
-        "polaroid": "/themes/anniversaire/frames/confetti-polaroid.svg",
-        "overlap": "/themes/anniversaire/frames/confetti-overlap.svg"
+        "grid": "themes/anniversaire/frames/confetti-grid.svg",
+        "strip": "themes/anniversaire/frames/confetti-strip.svg",
+        "polaroid": "themes/anniversaire/frames/confetti-polaroid.svg",
+        "overlap": "themes/anniversaire/frames/confetti-overlap.svg"
       }
     }
   ],
@@ -50,81 +50,81 @@
     {
       "id": "motifs",
       "name": "Motifs",
-      "src": "/themes/anniversaire/backgrounds/motifs.svg"
+      "src": "themes/anniversaire/backgrounds/motifs.svg"
     },
     {
       "id": "rayons",
       "name": "Rayons",
-      "src": "/themes/anniversaire/backgrounds/rayons.svg"
+      "src": "themes/anniversaire/backgrounds/rayons.svg"
     },
     {
       "id": "pois",
       "name": "Pois",
-      "src": "/themes/anniversaire/backgrounds/pois.svg"
+      "src": "themes/anniversaire/backgrounds/pois.svg"
     }
   ],
   "stickers": [
     {
       "id": "anniversaire/balloon",
-      "src": "/themes/anniversaire/stickers/balloon.svg"
+      "src": "themes/anniversaire/stickers/balloon.svg"
     },
     {
       "id": "anniversaire/balloons",
-      "src": "/themes/anniversaire/stickers/balloons.svg"
+      "src": "themes/anniversaire/stickers/balloons.svg"
     },
     {
       "id": "anniversaire/cake",
-      "src": "/themes/anniversaire/stickers/cake.svg"
+      "src": "themes/anniversaire/stickers/cake.svg"
     },
     {
       "id": "anniversaire/candle6",
-      "src": "/themes/anniversaire/stickers/candle6.svg"
+      "src": "themes/anniversaire/stickers/candle6.svg"
     },
     {
       "id": "anniversaire/gift",
-      "src": "/themes/anniversaire/stickers/gift.svg"
+      "src": "themes/anniversaire/stickers/gift.svg"
     },
     {
       "id": "anniversaire/partyHat",
-      "src": "/themes/anniversaire/stickers/partyHat.svg"
+      "src": "themes/anniversaire/stickers/partyHat.svg"
     },
     {
       "id": "anniversaire/confetti",
-      "src": "/themes/anniversaire/stickers/confetti.svg"
+      "src": "themes/anniversaire/stickers/confetti.svg"
     },
     {
       "id": "anniversaire/star",
-      "src": "/themes/anniversaire/stickers/star.svg"
+      "src": "themes/anniversaire/stickers/star.svg"
     },
     {
       "id": "anniversaire/heart",
-      "src": "/themes/anniversaire/stickers/heart.svg"
+      "src": "themes/anniversaire/stickers/heart.svg"
     },
     {
       "id": "anniversaire/lollipop",
-      "src": "/themes/anniversaire/stickers/lollipop.svg"
+      "src": "themes/anniversaire/stickers/lollipop.svg"
     },
     {
       "id": "anniversaire/bubble",
-      "src": "/themes/anniversaire/stickers/bubble.svg"
+      "src": "themes/anniversaire/stickers/bubble.svg"
     }
   ],
   "accessories": [
     {
       "id": "anniversaire/acc-partyHat",
-      "src": "/themes/anniversaire/accessories/partyHat.svg"
+      "src": "themes/anniversaire/accessories/partyHat.svg"
     },
     {
       "id": "anniversaire/acc-sunglasses",
-      "src": "/themes/anniversaire/accessories/sunglasses.svg"
+      "src": "themes/anniversaire/accessories/sunglasses.svg"
     },
     {
       "id": "anniversaire/acc-moustache",
-      "src": "/themes/anniversaire/accessories/moustache.svg"
+      "src": "themes/anniversaire/accessories/moustache.svg"
     },
     {
       "id": "anniversaire/acc-crown",
-      "src": "/themes/anniversaire/accessories/crown.svg"
+      "src": "themes/anniversaire/accessories/crown.svg"
     }
   ],
   "prompts": [
