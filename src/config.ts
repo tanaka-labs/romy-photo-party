@@ -22,7 +22,7 @@ export const DEFAULT_CONFIG: AppConfig = {
   title: 'Romy Photo Party',
   locale: 'fr-FR',
   photosPerSession: 4,
-  countdownSeconds: 5,
+  countdownSeconds: 3,
   output: { width: 1800, height: 2400, quality: 0.92 },
   soundOn: true,
   voiceOn: true,
@@ -34,7 +34,7 @@ export const DEFAULT_CONFIG: AppConfig = {
 
 const KEY = 'romy-photo-party:settings:v1';
 
-/** URL flags for simulated testing: ?simcam=1 (fake camera), ?fast=1 (1 s countdown). */
+/** URL flags for simulated testing: ?simcam=1 (fake camera), ?fast=1 (fast 3-2-1 countdown). */
 export const URL_FLAGS = (() => {
   const q = typeof location !== 'undefined' ? new URLSearchParams(location.search) : new URLSearchParams();
   return { simcam: q.has('simcam'), fast: q.has('fast'), nosw: q.has('nosw') };

@@ -30,7 +30,7 @@ Après la fête : Réglages parents (appui long ⚙︎ en bas à droite + calcul
 
 ## Fonctionnement
 
-Accueil → Thème → Caméra prête → 4 photos automatiques (consigne vocale + compte à rebours 5 s, bips sur 3-2-1) → Décoration → Bravo ! → Accueil.
+Accueil → Thème → Caméra prête → 4 photos automatiques (consigne vocale + au moins 3 s, puis compte à rebours 3-2-1 avec bips pour chaque photo) → Décoration → Bravo ! → Accueil.
 
 - **Caméra** : caméra avant (`facingMode: user`, idéal 1920×1080, sans micro), aperçu et photo en miroir, recadrage « cover » (jamais étiré), les images noires sont refusées. Arrêt de la caméra en décoration, en quittant ou si l'app passe en arrière-plan (proposition « Continuer » / « Recommencer »).
 - **Décoration** : 4 dispositions (grille 2×2, bande, polaroïds, superposés), 3 cadres et 3 fonds par thème, autocollants + accessoires (taper pour ajouter, glisser, +/−, rotation, supprimer, pincer à deux doigts), dessin 7 couleurs + arc-en-ciel, 3 tailles, gomme, annuler, tout effacer, textes prédéfinis + prénom. Changer de thème conserve photos et décorations.

@@ -29,8 +29,8 @@ export function CaptureScreen({ config, theme, onDone, onExit }: Props) {
   const finished = useRef(false);
   const onVideo = useCallback((v: HTMLVideoElement | null) => void (videoRef.current = v), []);
 
-  const countdownSec = URL_FLAGS.fast ? 1 : config.countdownSeconds;
-  const tickMs = URL_FLAGS.fast ? 250 : 1000;
+  const countdownSec = URL_FLAGS.fast ? 3 : config.countdownSeconds;
+  const tickMs = URL_FLAGS.fast ? 300 : 1000;
 
   const run = useCallback(async () => {
     if (running.current || finished.current) return; // prevent duplicate starts
@@ -49,7 +49,8 @@ export function CaptureScreen({ config, theme, onDone, onExit }: Props) {
         if (sig.aborted) return;
         setIndex(i);
         setPhase('prompt');
-        await Promise.race([speak(prompts[i], URL_FLAGS.fast ? 600 : 3500), sleep(URL_FLAGS.fast ? 600 : 3500, sig)]);
+        // show the prompt for at least a few seconds, longer if the voice is still speaking
+        await Promise.all([speak(prompts[i], URL_FLAGS.fast ? 1500 : 6000), sleep(URL_FLAGS.fast ? 600 : 3000, sig)]);
         setPhase('countdown');
         await runCountdown(countdownSec, (n) => {
           setCount(n);
@@ -71,7 +72,7 @@ export function CaptureScreen({ config, theme, onDone, onExit }: Props) {
         setPreviewUrl(url);
         await sleep(prefersReducedMotion() ? 80 : 250, sig);
         setPhase('preview');
-        await sleep(URL_FLAGS.fast ? 300 : 1400, sig);
+        await sleep(URL_FLAGS.fast ? 400 : 2000, sig);
         URL.revokeObjectURL(url);
         setPreviewUrl(null);
       }
