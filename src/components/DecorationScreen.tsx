@@ -15,6 +15,8 @@ interface Props {
   themes: ThemeManifest[];
   general: AssetRef[];
   imports: AssetRef[];
+  /** frames imported by the parents (transparent PNG) */
+  importFrames: AssetRef[];
   captures: Capture[];
   edit: EditState;
   header: HeaderText;
@@ -417,12 +419,24 @@ export function DecorationScreen(p: Props) {
                   </button>
                 ))}
               </div>
-              {theme.frames.length > 1 && (
+              {(theme.frames.length > 1 || p.importFrames.length > 0) && (
                 <>
                   <h3>Cadre</h3>
                   <div className="choice-row">
                     {theme.frames.map((f) => (
-                      <button key={f.id} className={`choice text ${e.frameId === f.id ? 'on' : ''}`} onClick={() => mutate((x) => (x.frameId = f.id))}>{f.name}</button>
+                      <button key={f.id} className={`choice text ${!e.customFrame && e.frameId === f.id ? 'on' : ''}`} onClick={() => mutate((x) => { x.frameId = f.id; x.customFrame = undefined; })}>{f.name}</button>
+                    ))}
+                  </div>
+                </>
+              )}
+              {p.importFrames.length > 0 && (
+                <>
+                  <h3>Mes cadres</h3>
+                  <div className="choice-row">
+                    {p.importFrames.map((f) => (
+                      <button key={f.id} className={`choice bg ${e.customFrame === f.src ? 'on' : ''}`} onClick={() => mutate((x) => (x.customFrame = f.src))} aria-label="Cadre importé">
+                        <img src={f.src} alt="" />
+                      </button>
                     ))}
                   </div>
                 </>

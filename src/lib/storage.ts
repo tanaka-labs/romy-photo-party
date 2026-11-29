@@ -21,6 +21,7 @@ export interface ImportedAsset {
   name: string;
   createdAt: number;
   blob: Blob; // re-encoded PNG
+  kind?: 'sticker' | 'frame'; // missing = sticker (older imports)
   width: number;
   height: number;
 }

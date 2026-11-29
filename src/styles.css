@@ -296,3 +296,4 @@ p { margin: 0; }
   *, *::before, *::after { animation-duration: .001s !important; animation-iteration-count: 1 !important; transition: none !important; }
   .flash { display: none; }
 }
+.import-grid.tall .import-item img { aspect-ratio: 3 / 4; }

@@ -38,6 +38,7 @@ Accueil → Thème → Caméra prête → 4 photos automatiques (consigne vocale
 - **Stockage** : IndexedDB (photo décorée, 4 originales, miniature, thème, disposition, date) en une transaction ; « Bravo » ne s'affiche qu'après validation. En cas d'erreur (ex. mémoire pleine) : décorations gardées, boutons Réessayer / Exporter.
 - **Enregistrer la photo** : feuille de partage iOS (`navigator.share`, choisir « Enregistrer l'image » pour Photos), sinon téléchargement + image en grand pour appui long. Safari ne peut pas écrire seul dans Photos.
 - **Espace parents** : appui long 1,5 s sur ⚙︎ ou ▦ puis addition. Réglages : prénom, âge, compte à rebours, sons, voix, verrou galerie, retour auto (30 s, seulement après enregistrement réussi et jamais pendant un partage), import d'images PNG/WebP/JPEG privées (validées, ré-encodées en PNG ; SVG refusés).
+- **Mes cadres** (réglages parents) : PNG transparent portrait 3:4 (idéal 1800 × 2400) avec des trous transparents pour les photos ; remplace le cadre du thème et son titre, à choisir dans l'onglet Cadre. Les cadres sans transparence sont refusés. Restent sur l'iPad, jamais publiés.
 - **PWA** : manifeste + service worker (coque de l'app et thèmes en cache, jamais les photos). Pas de mise à jour forcée pendant une séance.
 
 ## Configuration

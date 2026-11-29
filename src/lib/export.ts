@@ -76,7 +76,14 @@ export interface ValidatedImport { blob: Blob; width: number; height: number }
  * raster images are decoded and re-rasterized to PNG, which strips metadata and
  * cannot carry scripts or external references.
  */
-export async function validateAndRasterize(file: File): Promise<ValidatedImport> {
+export interface ImportOptions {
+  /** longest side of the stored PNG */
+  outMaxSide?: number;
+  /** frames must let the photos show through */
+  requireTransparency?: boolean;
+}
+
+export async function validateAndRasterize(file: File, opts: ImportOptions = {}): Promise<ValidatedImport> {
   if (!ALLOWED.includes(file.type)) throw new Error('Format non accepté (PNG, WebP ou JPEG uniquement).');
   if (file.size > IMPORT_LIMITS.maxBytes) throw new Error('Fichier trop lourd (8 Mo maximum).');
   const head = new Uint8Array(await file.slice(0, 12).arrayBuffer());
@@ -99,14 +106,31 @@ export async function validateAndRasterize(file: File): Promise<ValidatedImport>
     bmp.close();
     throw new Error('Image trop petite.');
   }
-  const scale = Math.min(1, IMPORT_LIMITS.outMaxSide / Math.max(width, height));
+  const scale = Math.min(1, (opts.outMaxSide ?? IMPORT_LIMITS.outMaxSide) / Math.max(width, height));
   const c = document.createElement('canvas');
   c.width = Math.round(width * scale);
   c.height = Math.round(height * scale);
   c.getContext('2d')!.drawImage(bmp, 0, 0, c.width, c.height);
   bmp.close();
+  if (opts.requireTransparency && transparentShare(c) < 0.03) {
+    c.width = c.height = 0;
+    throw new Error("Ce cadre n'a pas de zones transparentes : les photos seraient cachées. Utilise un PNG avec des trous transparents.");
+  }
   const blob = await new Promise<Blob>((res, rej) => c.toBlob((b) => (b ? res(b) : rej(new Error('Encodage impossible'))), 'image/png'));
   const out = { blob, width: c.width, height: c.height };
   c.width = c.height = 0;
   return out;
+}
+
+/** Share of (mostly) transparent pixels, sampled on a small copy. */
+export function transparentShare(src: HTMLCanvasElement): number {
+  const p = document.createElement('canvas');
+  p.width = 90;
+  p.height = 120;
+  const g = p.getContext('2d', { willReadFrequently: true })!;
+  g.drawImage(src, 0, 0, p.width, p.height);
+  const d = g.getImageData(0, 0, p.width, p.height).data;
+  let t = 0;
+  for (let i = 3; i < d.length; i += 4) if (d[i] < 128) t++;
+  return t / (d.length / 4);
 }

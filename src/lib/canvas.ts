@@ -28,6 +28,8 @@ export interface EditState {
   layout: LayoutId;
   frameId: string;
   backgroundId: string;
+  /** src of a frame imported by the parents; replaces the theme frame and header */
+  customFrame?: string;
   items: Item[];
   strokes: Stroke[];
 }
@@ -218,17 +220,10 @@ export function renderCollage(ctx: CanvasRenderingContext2D, W: number, H: numbe
   // 2. photos (each with its own mat so overlapping layouts stack correctly)
   layout.slots.forEach((s, i) => drawSlot(ctx, s, photos[i], k, pal));
 
-  // 3. transparent frame overlay
-  const frame = theme.frames.find((f) => f.id === edit.frameId) ?? theme.frames[0];
-  const frameSrc = frame?.layouts[edit.layout];
-  const frameImg = frameSrc ? getImage(frameSrc, onAssetLoad) : undefined;
-  if (frameImg) ctx.drawImage(frameImg, 0, 0, W, H);
-
-  // header texts belong to the frame
-  const titleSize = fitFont(ctx, header.title, 150 * k, 1120 * k);
-  drawText(ctx, header.title, W / 2, layout.titleY * k, titleSize, pal.title, pal.titleStroke);
-  drawText(ctx, header.subtitle, W / 2, layout.subtitleY * k, fitFont(ctx, header.subtitle, 78 * k, 1080 * k), pal.primary, '#ffffff');
-  drawText(ctx, header.date, W / 2, layout.dateY * k, fitFont(ctx, header.date, 56 * k, 620 * k), pal.title === '#ffffff' ? pal.primary : pal.title, '#ffffff');
+  // 3. transparent frame overlay (an imported frame replaces the theme frame and its header)
+  const custom = edit.customFrame ? getImage(edit.customFrame, onAssetLoad) : undefined;
+  if (custom) drawCover(ctx, custom, custom.naturalWidth, custom.naturalHeight, 0, 0, W, H);
+  else drawThemeFrame(ctx, W, H, k, theme, edit, layout, header, onAssetLoad);
 
   // 4. stickers & accessories
   for (const it of edit.items) {
@@ -308,4 +303,19 @@ export function frameLooksUsable(data: Uint8ClampedArray): boolean {
   const mean = sum / n;
   const variance = sumSq / n - mean * mean;
   return max > 18 && (variance > 4 || mean > 40);
+}
+
+type Layout = (typeof LAYOUTS)[LayoutId];
+
+/** Theme frame overlay plus the header texts that belong to it. */
+function drawThemeFrame(ctx: CanvasRenderingContext2D, W: number, H: number, k: number, theme: ThemeManifest, edit: EditState, layout: Layout, header: HeaderText, onAssetLoad?: () => void) {
+  const pal = theme.palette;
+  const frame = theme.frames.find((f) => f.id === edit.frameId) ?? theme.frames[0];
+  const frameSrc = frame?.layouts[edit.layout];
+  const frameImg = frameSrc ? getImage(frameSrc, onAssetLoad) : undefined;
+  if (frameImg) ctx.drawImage(frameImg, 0, 0, W, H);
+  const titleSize = fitFont(ctx, header.title, 150 * k, 1120 * k);
+  drawText(ctx, header.title, W / 2, layout.titleY * k, titleSize, pal.title, pal.titleStroke);
+  drawText(ctx, header.subtitle, W / 2, layout.subtitleY * k, fitFont(ctx, header.subtitle, 78 * k, 1080 * k), pal.primary, '#ffffff');
+  drawText(ctx, header.date, W / 2, layout.dateY * k, fitFont(ctx, header.date, 56 * k, 620 * k), pal.title === '#ffffff' ? pal.primary : pal.title, '#ffffff');
 }

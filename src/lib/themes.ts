@@ -1,5 +1,5 @@
 export interface Palette { bg1: string; bg2: string; bg3: string; primary: string; secondary: string; accent: string; light: string; title: string; titleStroke: string }
-export interface AssetRef { id: string; src: string }
+export interface AssetRef { id: string; src: string; kind?: 'sticker' | 'frame' }
 export interface FrameDef { id: string; name: string; layouts: Partial<Record<string, string>> }
 export interface ThemeManifest {
   id: string;

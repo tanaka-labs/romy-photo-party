@@ -61,7 +61,7 @@ export default function App() {
           const img = new Image();
           img.onload = () => registerReadyImage(src, img);
           img.src = src;
-          return { id: `import/${a.id}`, src };
+          return { id: `import/${a.id}`, src, kind: a.kind ?? 'sticker' };
         });
       });
     } catch {
@@ -171,7 +171,8 @@ export default function App() {
           theme={theme}
           themes={themes}
           general={library?.general ?? []}
-          imports={imports}
+          imports={imports.filter((a) => a.kind !== 'frame')}
+          importFrames={imports.filter((a) => a.kind === 'frame')}
           captures={captures}
           edit={edit}
           header={header}
