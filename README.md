@@ -16,6 +16,8 @@ Test sans caméra : ajouter `?simcam=1` (caméra simulée) et `?fast=1` (compte 
 
 ## iPad
 
+Version en ligne : https://tanaka-labs.github.io/romy-photo-party/ (GitHub Pages, déployée à chaque push sur `main`).
+
 La caméra exige **HTTPS** : déployer la version statique (Vercel, preset Vite, build `npm run build`, sortie `dist`), puis ouvrir l'URL https dans Safari et autoriser la caméra. Une adresse http://IP-du-Mac ou un fichier HTML envoyé par AirDrop ne donnera pas accès à la caméra.
 
 Avant la fête :
