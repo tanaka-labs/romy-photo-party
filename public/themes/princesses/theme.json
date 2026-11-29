@@ -1,0 +1,139 @@
+{
+  "id": "princesses",
+  "name": "Princesses",
+  "inspiredBy": "Disney Princess",
+  "preview": "/themes/princesses/preview.svg",
+  "palette": {
+    "bg1": "#ffe3f1",
+    "bg2": "#ffc2e0",
+    "bg3": "#ffe9b3",
+    "primary": "#ff6fb5",
+    "secondary": "#f6b93b",
+    "accent": "#ffd84d",
+    "light": "#fff4fa",
+    "title": "#d63c8f",
+    "titleStroke": "#ffffff"
+  },
+  "frames": [
+    {
+      "id": "classic",
+      "name": "Classique",
+      "layouts": {
+        "grid": "/themes/princesses/frames/classic-grid.svg",
+        "strip": "/themes/princesses/frames/classic-strip.svg",
+        "polaroid": "/themes/princesses/frames/classic-polaroid.svg",
+        "overlap": "/themes/princesses/frames/classic-overlap.svg"
+      }
+    },
+    {
+      "id": "rainbow",
+      "name": "Arc-en-ciel",
+      "layouts": {
+        "grid": "/themes/princesses/frames/rainbow-grid.svg",
+        "strip": "/themes/princesses/frames/rainbow-strip.svg",
+        "polaroid": "/themes/princesses/frames/rainbow-polaroid.svg",
+        "overlap": "/themes/princesses/frames/rainbow-overlap.svg"
+      }
+    },
+    {
+      "id": "confetti",
+      "name": "Confettis",
+      "layouts": {
+        "grid": "/themes/princesses/frames/confetti-grid.svg",
+        "strip": "/themes/princesses/frames/confetti-strip.svg",
+        "polaroid": "/themes/princesses/frames/confetti-polaroid.svg",
+        "overlap": "/themes/princesses/frames/confetti-overlap.svg"
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "motifs",
+      "name": "Motifs",
+      "src": "/themes/princesses/backgrounds/motifs.svg"
+    },
+    {
+      "id": "rayons",
+      "name": "Rayons",
+      "src": "/themes/princesses/backgrounds/rayons.svg"
+    },
+    {
+      "id": "pois",
+      "name": "Pois",
+      "src": "/themes/princesses/backgrounds/pois.svg"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "princesses/crown",
+      "src": "/themes/princesses/stickers/crown.svg"
+    },
+    {
+      "id": "princesses/tiara",
+      "src": "/themes/princesses/stickers/tiara.svg"
+    },
+    {
+      "id": "princesses/castle",
+      "src": "/themes/princesses/stickers/castle.svg"
+    },
+    {
+      "id": "princesses/gem",
+      "src": "/themes/princesses/stickers/gem.svg"
+    },
+    {
+      "id": "princesses/rose",
+      "src": "/themes/princesses/stickers/rose.svg"
+    },
+    {
+      "id": "princesses/wand",
+      "src": "/themes/princesses/stickers/wand.svg"
+    },
+    {
+      "id": "princesses/flower",
+      "src": "/themes/princesses/stickers/flower.svg"
+    },
+    {
+      "id": "princesses/heart",
+      "src": "/themes/princesses/stickers/heart.svg"
+    },
+    {
+      "id": "princesses/butterfly",
+      "src": "/themes/princesses/stickers/butterfly.svg"
+    },
+    {
+      "id": "princesses/sparkle",
+      "src": "/themes/princesses/stickers/sparkle.svg"
+    },
+    {
+      "id": "princesses/bow",
+      "src": "/themes/princesses/stickers/bow.svg"
+    },
+    {
+      "id": "princesses/star",
+      "src": "/themes/princesses/stickers/star.svg"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "princesses/acc-tiara",
+      "src": "/themes/princesses/accessories/tiara.svg"
+    },
+    {
+      "id": "princesses/acc-crown",
+      "src": "/themes/princesses/accessories/crown.svg"
+    },
+    {
+      "id": "princesses/acc-bow",
+      "src": "/themes/princesses/accessories/bow.svg"
+    },
+    {
+      "id": "princesses/acc-heartGlasses",
+      "src": "/themes/princesses/accessories/heartGlasses.svg"
+    }
+  ],
+  "prompts": [
+    "Fais une révérence !",
+    "Montre ta couronne !",
+    "Envoie un bisou magique !"
+  ]
+}

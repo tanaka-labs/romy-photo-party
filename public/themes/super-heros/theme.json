@@ -1,0 +1,135 @@
+{
+  "id": "super-heros",
+  "name": "Super-héros",
+  "inspiredBy": "Super-héros",
+  "preview": "/themes/super-heros/preview.svg",
+  "palette": {
+    "bg1": "#fff36b",
+    "bg2": "#ff5a5a",
+    "bg3": "#4d7cff",
+    "primary": "#e8343a",
+    "secondary": "#2f62e8",
+    "accent": "#ffd400",
+    "light": "#ffffff",
+    "title": "#ffffff",
+    "titleStroke": "#1d2a6b"
+  },
+  "frames": [
+    {
+      "id": "classic",
+      "name": "Classique",
+      "layouts": {
+        "grid": "/themes/super-heros/frames/classic-grid.svg",
+        "strip": "/themes/super-heros/frames/classic-strip.svg",
+        "polaroid": "/themes/super-heros/frames/classic-polaroid.svg",
+        "overlap": "/themes/super-heros/frames/classic-overlap.svg"
+      }
+    },
+    {
+      "id": "rainbow",
+      "name": "Arc-en-ciel",
+      "layouts": {
+        "grid": "/themes/super-heros/frames/rainbow-grid.svg",
+        "strip": "/themes/super-heros/frames/rainbow-strip.svg",
+        "polaroid": "/themes/super-heros/frames/rainbow-polaroid.svg",
+        "overlap": "/themes/super-heros/frames/rainbow-overlap.svg"
+      }
+    },
+    {
+      "id": "confetti",
+      "name": "Confettis",
+      "layouts": {
+        "grid": "/themes/super-heros/frames/confetti-grid.svg",
+        "strip": "/themes/super-heros/frames/confetti-strip.svg",
+        "polaroid": "/themes/super-heros/frames/confetti-polaroid.svg",
+        "overlap": "/themes/super-heros/frames/confetti-overlap.svg"
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "motifs",
+      "name": "Motifs",
+      "src": "/themes/super-heros/backgrounds/motifs.svg"
+    },
+    {
+      "id": "rayons",
+      "name": "Rayons",
+      "src": "/themes/super-heros/backgrounds/rayons.svg"
+    },
+    {
+      "id": "pois",
+      "name": "Pois",
+      "src": "/themes/super-heros/backgrounds/pois.svg"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "super-heros/pow",
+      "src": "/themes/super-heros/stickers/pow.svg"
+    },
+    {
+      "id": "super-heros/boum",
+      "src": "/themes/super-heros/stickers/boum.svg"
+    },
+    {
+      "id": "super-heros/zap",
+      "src": "/themes/super-heros/stickers/zap.svg"
+    },
+    {
+      "id": "super-heros/mask",
+      "src": "/themes/super-heros/stickers/mask.svg"
+    },
+    {
+      "id": "super-heros/shield",
+      "src": "/themes/super-heros/stickers/shield.svg"
+    },
+    {
+      "id": "super-heros/lightning",
+      "src": "/themes/super-heros/stickers/lightning.svg"
+    },
+    {
+      "id": "super-heros/web",
+      "src": "/themes/super-heros/stickers/web.svg"
+    },
+    {
+      "id": "super-heros/muscle",
+      "src": "/themes/super-heros/stickers/muscle.svg"
+    },
+    {
+      "id": "super-heros/rocket",
+      "src": "/themes/super-heros/stickers/rocket.svg"
+    },
+    {
+      "id": "super-heros/star",
+      "src": "/themes/super-heros/stickers/star.svg"
+    },
+    {
+      "id": "super-heros/bubbleWow",
+      "src": "/themes/super-heros/stickers/bubbleWow.svg"
+    },
+    {
+      "id": "super-heros/sunglasses",
+      "src": "/themes/super-heros/stickers/sunglasses.svg"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "super-heros/acc-mask",
+      "src": "/themes/super-heros/accessories/mask.svg"
+    },
+    {
+      "id": "super-heros/acc-sunglasses",
+      "src": "/themes/super-heros/accessories/sunglasses.svg"
+    },
+    {
+      "id": "super-heros/acc-starGlasses",
+      "src": "/themes/super-heros/accessories/starGlasses.svg"
+    }
+  ],
+  "prompts": [
+    "Prends une pose de super-héros !",
+    "Montre tes muscles !",
+    "Fais semblant de voler !"
+  ]
+}

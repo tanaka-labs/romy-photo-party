@@ -1,0 +1,62 @@
+{
+  "id": "_general",
+  "name": "Pour tout le monde",
+  "stickers": [
+    {
+      "id": "_general/crown",
+      "src": "/themes/_general/stickers/crown.svg"
+    },
+    {
+      "id": "_general/sunglasses",
+      "src": "/themes/_general/stickers/sunglasses.svg"
+    },
+    {
+      "id": "_general/catEars",
+      "src": "/themes/_general/stickers/catEars.svg"
+    },
+    {
+      "id": "_general/partyHat",
+      "src": "/themes/_general/stickers/partyHat.svg"
+    },
+    {
+      "id": "_general/heart",
+      "src": "/themes/_general/stickers/heart.svg"
+    },
+    {
+      "id": "_general/butterfly",
+      "src": "/themes/_general/stickers/butterfly.svg"
+    },
+    {
+      "id": "_general/rocket",
+      "src": "/themes/_general/stickers/rocket.svg"
+    },
+    {
+      "id": "_general/balloon",
+      "src": "/themes/_general/stickers/balloon.svg"
+    },
+    {
+      "id": "_general/flower",
+      "src": "/themes/_general/stickers/flower.svg"
+    },
+    {
+      "id": "_general/star",
+      "src": "/themes/_general/stickers/star.svg"
+    },
+    {
+      "id": "_general/bubble",
+      "src": "/themes/_general/stickers/bubble.svg"
+    },
+    {
+      "id": "_general/bubbleWow",
+      "src": "/themes/_general/stickers/bubbleWow.svg"
+    },
+    {
+      "id": "_general/rainbow",
+      "src": "/themes/_general/stickers/rainbow.svg"
+    },
+    {
+      "id": "_general/moustache",
+      "src": "/themes/_general/stickers/moustache.svg"
+    }
+  ]
+}

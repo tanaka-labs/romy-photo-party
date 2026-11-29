@@ -1,0 +1,135 @@
+{
+  "id": "ice-kingdom",
+  "name": "Royaume de glace",
+  "inspiredBy": "Frozen",
+  "preview": "/themes/ice-kingdom/preview.svg",
+  "palette": {
+    "bg1": "#e8f7ff",
+    "bg2": "#a9dcff",
+    "bg3": "#c9b8ff",
+    "primary": "#5aa9ff",
+    "secondary": "#8a7dff",
+    "accent": "#ffffff",
+    "light": "#f2fbff",
+    "title": "#2f6fd6",
+    "titleStroke": "#ffffff"
+  },
+  "frames": [
+    {
+      "id": "classic",
+      "name": "Classique",
+      "layouts": {
+        "grid": "/themes/ice-kingdom/frames/classic-grid.svg",
+        "strip": "/themes/ice-kingdom/frames/classic-strip.svg",
+        "polaroid": "/themes/ice-kingdom/frames/classic-polaroid.svg",
+        "overlap": "/themes/ice-kingdom/frames/classic-overlap.svg"
+      }
+    },
+    {
+      "id": "rainbow",
+      "name": "Arc-en-ciel",
+      "layouts": {
+        "grid": "/themes/ice-kingdom/frames/rainbow-grid.svg",
+        "strip": "/themes/ice-kingdom/frames/rainbow-strip.svg",
+        "polaroid": "/themes/ice-kingdom/frames/rainbow-polaroid.svg",
+        "overlap": "/themes/ice-kingdom/frames/rainbow-overlap.svg"
+      }
+    },
+    {
+      "id": "confetti",
+      "name": "Confettis",
+      "layouts": {
+        "grid": "/themes/ice-kingdom/frames/confetti-grid.svg",
+        "strip": "/themes/ice-kingdom/frames/confetti-strip.svg",
+        "polaroid": "/themes/ice-kingdom/frames/confetti-polaroid.svg",
+        "overlap": "/themes/ice-kingdom/frames/confetti-overlap.svg"
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "motifs",
+      "name": "Motifs",
+      "src": "/themes/ice-kingdom/backgrounds/motifs.svg"
+    },
+    {
+      "id": "rayons",
+      "name": "Rayons",
+      "src": "/themes/ice-kingdom/backgrounds/rayons.svg"
+    },
+    {
+      "id": "pois",
+      "name": "Pois",
+      "src": "/themes/ice-kingdom/backgrounds/pois.svg"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "ice-kingdom/snowflake",
+      "src": "/themes/ice-kingdom/stickers/snowflake.svg"
+    },
+    {
+      "id": "ice-kingdom/crystal",
+      "src": "/themes/ice-kingdom/stickers/crystal.svg"
+    },
+    {
+      "id": "ice-kingdom/castle",
+      "src": "/themes/ice-kingdom/stickers/castle.svg"
+    },
+    {
+      "id": "ice-kingdom/snowman",
+      "src": "/themes/ice-kingdom/stickers/snowman.svg"
+    },
+    {
+      "id": "ice-kingdom/wand",
+      "src": "/themes/ice-kingdom/stickers/wand.svg"
+    },
+    {
+      "id": "ice-kingdom/sparkle",
+      "src": "/themes/ice-kingdom/stickers/sparkle.svg"
+    },
+    {
+      "id": "ice-kingdom/tiara",
+      "src": "/themes/ice-kingdom/stickers/tiara.svg"
+    },
+    {
+      "id": "ice-kingdom/star",
+      "src": "/themes/ice-kingdom/stickers/star.svg"
+    },
+    {
+      "id": "ice-kingdom/cloud",
+      "src": "/themes/ice-kingdom/stickers/cloud.svg"
+    },
+    {
+      "id": "ice-kingdom/heart",
+      "src": "/themes/ice-kingdom/stickers/heart.svg"
+    },
+    {
+      "id": "ice-kingdom/gem",
+      "src": "/themes/ice-kingdom/stickers/gem.svg"
+    },
+    {
+      "id": "ice-kingdom/moon",
+      "src": "/themes/ice-kingdom/stickers/moon.svg"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "ice-kingdom/acc-tiara",
+      "src": "/themes/ice-kingdom/accessories/tiara.svg"
+    },
+    {
+      "id": "ice-kingdom/acc-crown",
+      "src": "/themes/ice-kingdom/accessories/crown.svg"
+    },
+    {
+      "id": "ice-kingdom/acc-starGlasses",
+      "src": "/themes/ice-kingdom/accessories/starGlasses.svg"
+    }
+  ],
+  "prompts": [
+    "Lance un sort de glace !",
+    "Danse comme une reine !",
+    "Fais un bonhomme de neige !"
+  ]
+}

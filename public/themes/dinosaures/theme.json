@@ -1,0 +1,126 @@
+{
+  "id": "dinosaures",
+  "name": "Dinosaures",
+  "inspiredBy": "Dinosaures",
+  "preview": "/themes/dinosaures/preview.svg",
+  "palette": {
+    "bg1": "#e4ffd6",
+    "bg2": "#9fe69a",
+    "bg3": "#ffe59a",
+    "primary": "#46b85a",
+    "secondary": "#ff9f43",
+    "accent": "#ffd23f",
+    "light": "#f4ffe9",
+    "title": "#2e7d32",
+    "titleStroke": "#ffffff"
+  },
+  "frames": [
+    {
+      "id": "classic",
+      "name": "Classique",
+      "layouts": {
+        "grid": "/themes/dinosaures/frames/classic-grid.svg",
+        "strip": "/themes/dinosaures/frames/classic-strip.svg",
+        "polaroid": "/themes/dinosaures/frames/classic-polaroid.svg",
+        "overlap": "/themes/dinosaures/frames/classic-overlap.svg"
+      }
+    },
+    {
+      "id": "rainbow",
+      "name": "Arc-en-ciel",
+      "layouts": {
+        "grid": "/themes/dinosaures/frames/rainbow-grid.svg",
+        "strip": "/themes/dinosaures/frames/rainbow-strip.svg",
+        "polaroid": "/themes/dinosaures/frames/rainbow-polaroid.svg",
+        "overlap": "/themes/dinosaures/frames/rainbow-overlap.svg"
+      }
+    },
+    {
+      "id": "confetti",
+      "name": "Confettis",
+      "layouts": {
+        "grid": "/themes/dinosaures/frames/confetti-grid.svg",
+        "strip": "/themes/dinosaures/frames/confetti-strip.svg",
+        "polaroid": "/themes/dinosaures/frames/confetti-polaroid.svg",
+        "overlap": "/themes/dinosaures/frames/confetti-overlap.svg"
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "motifs",
+      "name": "Motifs",
+      "src": "/themes/dinosaures/backgrounds/motifs.svg"
+    },
+    {
+      "id": "rayons",
+      "name": "Rayons",
+      "src": "/themes/dinosaures/backgrounds/rayons.svg"
+    },
+    {
+      "id": "pois",
+      "name": "Pois",
+      "src": "/themes/dinosaures/backgrounds/pois.svg"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "dinosaures/dino",
+      "src": "/themes/dinosaures/stickers/dino.svg"
+    },
+    {
+      "id": "dinosaures/footprint",
+      "src": "/themes/dinosaures/stickers/footprint.svg"
+    },
+    {
+      "id": "dinosaures/volcano",
+      "src": "/themes/dinosaures/stickers/volcano.svg"
+    },
+    {
+      "id": "dinosaures/egg",
+      "src": "/themes/dinosaures/stickers/egg.svg"
+    },
+    {
+      "id": "dinosaures/leaf",
+      "src": "/themes/dinosaures/stickers/leaf.svg"
+    },
+    {
+      "id": "dinosaures/bone",
+      "src": "/themes/dinosaures/stickers/bone.svg"
+    },
+    {
+      "id": "dinosaures/palm",
+      "src": "/themes/dinosaures/stickers/palm.svg"
+    },
+    {
+      "id": "dinosaures/star",
+      "src": "/themes/dinosaures/stickers/star.svg"
+    },
+    {
+      "id": "dinosaures/rocket",
+      "src": "/themes/dinosaures/stickers/rocket.svg"
+    },
+    {
+      "id": "dinosaures/sunglasses",
+      "src": "/themes/dinosaures/stickers/sunglasses.svg"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "dinosaures/acc-sunglasses",
+      "src": "/themes/dinosaures/accessories/sunglasses.svg"
+    },
+    {
+      "id": "dinosaures/acc-partyHat",
+      "src": "/themes/dinosaures/accessories/partyHat.svg"
+    },
+    {
+      "id": "dinosaures/acc-moustache",
+      "src": "/themes/dinosaures/accessories/moustache.svg"
+    }
+  ],
+  "prompts": [
+    "Fais comme un dinosaure !",
+    "Rugis très fort !"
+  ]
+}

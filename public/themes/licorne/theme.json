@@ -1,0 +1,126 @@
+{
+  "id": "licorne",
+  "name": "Licorne",
+  "inspiredBy": "Licorne",
+  "preview": "/themes/licorne/preview.svg",
+  "palette": {
+    "bg1": "#fde2ff",
+    "bg2": "#c9e4ff",
+    "bg3": "#fff3c4",
+    "primary": "#ff9de2",
+    "secondary": "#9bb8ff",
+    "accent": "#ffd36e",
+    "light": "#ffffff",
+    "title": "#b05fd6",
+    "titleStroke": "#ffffff"
+  },
+  "frames": [
+    {
+      "id": "classic",
+      "name": "Classique",
+      "layouts": {
+        "grid": "/themes/licorne/frames/classic-grid.svg",
+        "strip": "/themes/licorne/frames/classic-strip.svg",
+        "polaroid": "/themes/licorne/frames/classic-polaroid.svg",
+        "overlap": "/themes/licorne/frames/classic-overlap.svg"
+      }
+    },
+    {
+      "id": "rainbow",
+      "name": "Arc-en-ciel",
+      "layouts": {
+        "grid": "/themes/licorne/frames/rainbow-grid.svg",
+        "strip": "/themes/licorne/frames/rainbow-strip.svg",
+        "polaroid": "/themes/licorne/frames/rainbow-polaroid.svg",
+        "overlap": "/themes/licorne/frames/rainbow-overlap.svg"
+      }
+    },
+    {
+      "id": "confetti",
+      "name": "Confettis",
+      "layouts": {
+        "grid": "/themes/licorne/frames/confetti-grid.svg",
+        "strip": "/themes/licorne/frames/confetti-strip.svg",
+        "polaroid": "/themes/licorne/frames/confetti-polaroid.svg",
+        "overlap": "/themes/licorne/frames/confetti-overlap.svg"
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "motifs",
+      "name": "Motifs",
+      "src": "/themes/licorne/backgrounds/motifs.svg"
+    },
+    {
+      "id": "rayons",
+      "name": "Rayons",
+      "src": "/themes/licorne/backgrounds/rayons.svg"
+    },
+    {
+      "id": "pois",
+      "name": "Pois",
+      "src": "/themes/licorne/backgrounds/pois.svg"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "licorne/unicorn",
+      "src": "/themes/licorne/stickers/unicorn.svg"
+    },
+    {
+      "id": "licorne/rainbow",
+      "src": "/themes/licorne/stickers/rainbow.svg"
+    },
+    {
+      "id": "licorne/cloud",
+      "src": "/themes/licorne/stickers/cloud.svg"
+    },
+    {
+      "id": "licorne/star",
+      "src": "/themes/licorne/stickers/star.svg"
+    },
+    {
+      "id": "licorne/moon",
+      "src": "/themes/licorne/stickers/moon.svg"
+    },
+    {
+      "id": "licorne/sparkle",
+      "src": "/themes/licorne/stickers/sparkle.svg"
+    },
+    {
+      "id": "licorne/heart",
+      "src": "/themes/licorne/stickers/heart.svg"
+    },
+    {
+      "id": "licorne/wand",
+      "src": "/themes/licorne/stickers/wand.svg"
+    },
+    {
+      "id": "licorne/butterfly",
+      "src": "/themes/licorne/stickers/butterfly.svg"
+    },
+    {
+      "id": "licorne/gem",
+      "src": "/themes/licorne/stickers/gem.svg"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "licorne/acc-tiara",
+      "src": "/themes/licorne/accessories/tiara.svg"
+    },
+    {
+      "id": "licorne/acc-starGlasses",
+      "src": "/themes/licorne/accessories/starGlasses.svg"
+    },
+    {
+      "id": "licorne/acc-bow",
+      "src": "/themes/licorne/accessories/bow.svg"
+    }
+  ],
+  "prompts": [
+    "Fais un vœu magique !",
+    "Galope comme une licorne !"
+  ]
+}

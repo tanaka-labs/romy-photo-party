@@ -1,0 +1,140 @@
+{
+  "id": "kpop-stars",
+  "name": "Stars de la K-pop",
+  "inspiredBy": "KPop Demon Hunters",
+  "preview": "/themes/kpop-stars/preview.svg",
+  "palette": {
+    "bg1": "#2a1259",
+    "bg2": "#7b2ff7",
+    "bg3": "#ff4fd8",
+    "primary": "#c86bff",
+    "secondary": "#ff4fd8",
+    "accent": "#ffe066",
+    "light": "#9ef0ff",
+    "title": "#ffffff",
+    "titleStroke": "#5b1aa8"
+  },
+  "frames": [
+    {
+      "id": "classic",
+      "name": "Classique",
+      "layouts": {
+        "grid": "/themes/kpop-stars/frames/classic-grid.svg",
+        "strip": "/themes/kpop-stars/frames/classic-strip.svg",
+        "polaroid": "/themes/kpop-stars/frames/classic-polaroid.svg",
+        "overlap": "/themes/kpop-stars/frames/classic-overlap.svg"
+      }
+    },
+    {
+      "id": "rainbow",
+      "name": "Arc-en-ciel",
+      "layouts": {
+        "grid": "/themes/kpop-stars/frames/rainbow-grid.svg",
+        "strip": "/themes/kpop-stars/frames/rainbow-strip.svg",
+        "polaroid": "/themes/kpop-stars/frames/rainbow-polaroid.svg",
+        "overlap": "/themes/kpop-stars/frames/rainbow-overlap.svg"
+      }
+    },
+    {
+      "id": "confetti",
+      "name": "Confettis",
+      "layouts": {
+        "grid": "/themes/kpop-stars/frames/confetti-grid.svg",
+        "strip": "/themes/kpop-stars/frames/confetti-strip.svg",
+        "polaroid": "/themes/kpop-stars/frames/confetti-polaroid.svg",
+        "overlap": "/themes/kpop-stars/frames/confetti-overlap.svg"
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "motifs",
+      "name": "Motifs",
+      "src": "/themes/kpop-stars/backgrounds/motifs.svg"
+    },
+    {
+      "id": "rayons",
+      "name": "Rayons",
+      "src": "/themes/kpop-stars/backgrounds/rayons.svg"
+    },
+    {
+      "id": "pois",
+      "name": "Pois",
+      "src": "/themes/kpop-stars/backgrounds/pois.svg"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "kpop-stars/mic",
+      "src": "/themes/kpop-stars/stickers/mic.svg"
+    },
+    {
+      "id": "kpop-stars/neonStar",
+      "src": "/themes/kpop-stars/stickers/neonStar.svg"
+    },
+    {
+      "id": "kpop-stars/lightning",
+      "src": "/themes/kpop-stars/stickers/lightning.svg"
+    },
+    {
+      "id": "kpop-stars/note",
+      "src": "/themes/kpop-stars/stickers/note.svg"
+    },
+    {
+      "id": "kpop-stars/heart",
+      "src": "/themes/kpop-stars/stickers/heart.svg"
+    },
+    {
+      "id": "kpop-stars/sparkle",
+      "src": "/themes/kpop-stars/stickers/sparkle.svg"
+    },
+    {
+      "id": "kpop-stars/star",
+      "src": "/themes/kpop-stars/stickers/star.svg"
+    },
+    {
+      "id": "kpop-stars/starGlasses",
+      "src": "/themes/kpop-stars/stickers/starGlasses.svg"
+    },
+    {
+      "id": "kpop-stars/zap",
+      "src": "/themes/kpop-stars/stickers/zap.svg"
+    },
+    {
+      "id": "kpop-stars/crown",
+      "src": "/themes/kpop-stars/stickers/crown.svg"
+    },
+    {
+      "id": "kpop-stars/heartGlasses",
+      "src": "/themes/kpop-stars/stickers/heartGlasses.svg"
+    },
+    {
+      "id": "kpop-stars/gem",
+      "src": "/themes/kpop-stars/stickers/gem.svg"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "kpop-stars/acc-starGlasses",
+      "src": "/themes/kpop-stars/accessories/starGlasses.svg"
+    },
+    {
+      "id": "kpop-stars/acc-crown",
+      "src": "/themes/kpop-stars/accessories/crown.svg"
+    },
+    {
+      "id": "kpop-stars/acc-heartGlasses",
+      "src": "/themes/kpop-stars/accessories/heartGlasses.svg"
+    },
+    {
+      "id": "kpop-stars/acc-catEars",
+      "src": "/themes/kpop-stars/accessories/catEars.svg"
+    }
+  ],
+  "prompts": [
+    "Chante comme une star !",
+    "Prends une pose de K-pop !",
+    "Fais un cœur avec tes doigts !",
+    "Montre tes super-pouvoirs !"
+  ]
+}

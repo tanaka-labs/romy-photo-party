@@ -1,0 +1,134 @@
+{
+  "id": "aloha",
+  "name": "Aloha les vagues",
+  "inspiredBy": "Stitch",
+  "preview": "/themes/aloha/preview.svg",
+  "palette": {
+    "bg1": "#b8f1ff",
+    "bg2": "#4fc3f7",
+    "bg3": "#7ee8c2",
+    "primary": "#3a8dff",
+    "secondary": "#ff7aa8",
+    "accent": "#ffd23f",
+    "light": "#e9fbff",
+    "title": "#1e5fbf",
+    "titleStroke": "#ffffff"
+  },
+  "frames": [
+    {
+      "id": "classic",
+      "name": "Classique",
+      "layouts": {
+        "grid": "/themes/aloha/frames/classic-grid.svg",
+        "strip": "/themes/aloha/frames/classic-strip.svg",
+        "polaroid": "/themes/aloha/frames/classic-polaroid.svg",
+        "overlap": "/themes/aloha/frames/classic-overlap.svg"
+      }
+    },
+    {
+      "id": "rainbow",
+      "name": "Arc-en-ciel",
+      "layouts": {
+        "grid": "/themes/aloha/frames/rainbow-grid.svg",
+        "strip": "/themes/aloha/frames/rainbow-strip.svg",
+        "polaroid": "/themes/aloha/frames/rainbow-polaroid.svg",
+        "overlap": "/themes/aloha/frames/rainbow-overlap.svg"
+      }
+    },
+    {
+      "id": "confetti",
+      "name": "Confettis",
+      "layouts": {
+        "grid": "/themes/aloha/frames/confetti-grid.svg",
+        "strip": "/themes/aloha/frames/confetti-strip.svg",
+        "polaroid": "/themes/aloha/frames/confetti-polaroid.svg",
+        "overlap": "/themes/aloha/frames/confetti-overlap.svg"
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "motifs",
+      "name": "Motifs",
+      "src": "/themes/aloha/backgrounds/motifs.svg"
+    },
+    {
+      "id": "rayons",
+      "name": "Rayons",
+      "src": "/themes/aloha/backgrounds/rayons.svg"
+    },
+    {
+      "id": "pois",
+      "name": "Pois",
+      "src": "/themes/aloha/backgrounds/pois.svg"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "aloha/alien",
+      "src": "/themes/aloha/stickers/alien.svg"
+    },
+    {
+      "id": "aloha/hibiscus",
+      "src": "/themes/aloha/stickers/hibiscus.svg"
+    },
+    {
+      "id": "aloha/wave",
+      "src": "/themes/aloha/stickers/wave.svg"
+    },
+    {
+      "id": "aloha/palm",
+      "src": "/themes/aloha/stickers/palm.svg"
+    },
+    {
+      "id": "aloha/pineapple",
+      "src": "/themes/aloha/stickers/pineapple.svg"
+    },
+    {
+      "id": "aloha/surfboard",
+      "src": "/themes/aloha/stickers/surfboard.svg"
+    },
+    {
+      "id": "aloha/sunglasses",
+      "src": "/themes/aloha/stickers/sunglasses.svg"
+    },
+    {
+      "id": "aloha/flower",
+      "src": "/themes/aloha/stickers/flower.svg"
+    },
+    {
+      "id": "aloha/heart",
+      "src": "/themes/aloha/stickers/heart.svg"
+    },
+    {
+      "id": "aloha/star",
+      "src": "/themes/aloha/stickers/star.svg"
+    },
+    {
+      "id": "aloha/bubble",
+      "src": "/themes/aloha/stickers/bubble.svg"
+    },
+    {
+      "id": "aloha/lollipop",
+      "src": "/themes/aloha/stickers/lollipop.svg"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "aloha/acc-sunglasses",
+      "src": "/themes/aloha/accessories/sunglasses.svg"
+    },
+    {
+      "id": "aloha/acc-hibiscus",
+      "src": "/themes/aloha/accessories/hibiscus.svg"
+    },
+    {
+      "id": "aloha/acc-heartGlasses",
+      "src": "/themes/aloha/accessories/heartGlasses.svg"
+    }
+  ],
+  "prompts": [
+    "Fais une pose de surfeur !",
+    "Fais une grimace rigolote !"
+  ]
+}

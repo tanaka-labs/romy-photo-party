@@ -1,0 +1,126 @@
+{
+  "id": "kawaii",
+  "name": "Kawaii Japon",
+  "inspiredBy": "Kawaii Japan",
+  "preview": "/themes/kawaii/preview.svg",
+  "palette": {
+    "bg1": "#fff0f5",
+    "bg2": "#ffd1e3",
+    "bg3": "#d9f7e8",
+    "primary": "#ff8fb1",
+    "secondary": "#7fd8be",
+    "accent": "#ffd166",
+    "light": "#ffffff",
+    "title": "#e0558a",
+    "titleStroke": "#ffffff"
+  },
+  "frames": [
+    {
+      "id": "classic",
+      "name": "Classique",
+      "layouts": {
+        "grid": "/themes/kawaii/frames/classic-grid.svg",
+        "strip": "/themes/kawaii/frames/classic-strip.svg",
+        "polaroid": "/themes/kawaii/frames/classic-polaroid.svg",
+        "overlap": "/themes/kawaii/frames/classic-overlap.svg"
+      }
+    },
+    {
+      "id": "rainbow",
+      "name": "Arc-en-ciel",
+      "layouts": {
+        "grid": "/themes/kawaii/frames/rainbow-grid.svg",
+        "strip": "/themes/kawaii/frames/rainbow-strip.svg",
+        "polaroid": "/themes/kawaii/frames/rainbow-polaroid.svg",
+        "overlap": "/themes/kawaii/frames/rainbow-overlap.svg"
+      }
+    },
+    {
+      "id": "confetti",
+      "name": "Confettis",
+      "layouts": {
+        "grid": "/themes/kawaii/frames/confetti-grid.svg",
+        "strip": "/themes/kawaii/frames/confetti-strip.svg",
+        "polaroid": "/themes/kawaii/frames/confetti-polaroid.svg",
+        "overlap": "/themes/kawaii/frames/confetti-overlap.svg"
+      }
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "motifs",
+      "name": "Motifs",
+      "src": "/themes/kawaii/backgrounds/motifs.svg"
+    },
+    {
+      "id": "rayons",
+      "name": "Rayons",
+      "src": "/themes/kawaii/backgrounds/rayons.svg"
+    },
+    {
+      "id": "pois",
+      "name": "Pois",
+      "src": "/themes/kawaii/backgrounds/pois.svg"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "kawaii/sakura",
+      "src": "/themes/kawaii/stickers/sakura.svg"
+    },
+    {
+      "id": "kawaii/onigiri",
+      "src": "/themes/kawaii/stickers/onigiri.svg"
+    },
+    {
+      "id": "kawaii/bunny",
+      "src": "/themes/kawaii/stickers/bunny.svg"
+    },
+    {
+      "id": "kawaii/daruma",
+      "src": "/themes/kawaii/stickers/daruma.svg"
+    },
+    {
+      "id": "kawaii/bubbleTea",
+      "src": "/themes/kawaii/stickers/bubbleTea.svg"
+    },
+    {
+      "id": "kawaii/heart",
+      "src": "/themes/kawaii/stickers/heart.svg"
+    },
+    {
+      "id": "kawaii/cloud",
+      "src": "/themes/kawaii/stickers/cloud.svg"
+    },
+    {
+      "id": "kawaii/star",
+      "src": "/themes/kawaii/stickers/star.svg"
+    },
+    {
+      "id": "kawaii/bow",
+      "src": "/themes/kawaii/stickers/bow.svg"
+    },
+    {
+      "id": "kawaii/sparkle",
+      "src": "/themes/kawaii/stickers/sparkle.svg"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "kawaii/acc-bow",
+      "src": "/themes/kawaii/accessories/bow.svg"
+    },
+    {
+      "id": "kawaii/acc-catEars",
+      "src": "/themes/kawaii/accessories/catEars.svg"
+    },
+    {
+      "id": "kawaii/acc-heartGlasses",
+      "src": "/themes/kawaii/accessories/heartGlasses.svg"
+    }
+  ],
+  "prompts": [
+    "Fais un cœur !",
+    "Fais un signe de paix !"
+  ]
+}
